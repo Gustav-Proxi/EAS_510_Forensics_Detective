@@ -1,0 +1,11 @@
+wikipedia
+reportlab
+scikit-learn
+pandas
+matplotlib
+seaborn
+fpdf2
+pylatex
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib

@@ -1,0 +1,31 @@
+# Python
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+
+# Large model files (original files only, chunks are allowed)
+models/SVM_model.pkl
+models/X_test.npy
+
+# Google API Credentials (DO NOT COMMIT THESE)
+
+credentials.json
+token.json
+
+# macOS
+
+.DS_Store
+
+# IDE specific
+
+.idea/
+.vscode/
+# Ignore large folders
+models/
+data/
+images/
